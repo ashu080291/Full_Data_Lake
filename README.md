@@ -114,7 +114,7 @@ After completion of these steps, no SDLF artifacts are left.
 
 ## Authors
 
-Cyril Fait, Abiola Babsalaam, Debaprasun Chakraborty, Navin Irimpan, Shakti Singh Shekhawat, Judith Joseph and [open source contributors](https://github.com/awslabs/aws-serverless-data-lake-framework/graphs/contributors).
+Ashutosh Pandey (Rah Infotech)
 
 ## Customers using the SDLF
 
